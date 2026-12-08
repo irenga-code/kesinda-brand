@@ -1,0 +1,33 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f5f1ee;color:#000;font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+[hidden]{display:none!important}
+h1,h2{font-family:Georgia,serif;font-weight:400;margin:0 0 8px}
+h2{font-size:1.5rem}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer;background:#fff;border:1px solid #3b2115;padding:9px 14px;border-radius:3px}
+button.main{background:#3b2115;color:#fff;font-weight:600}
+button:disabled{opacity:.4;cursor:default}
+:focus-visible{outline:3px solid #a9744c;outline-offset:2px}
+label{display:grid;gap:4px;font-weight:600;font-size:.9rem;min-width:0}
+input:not([type=checkbox]),textarea,select{width:100%;padding:10px;border:1px solid #9b867a;border-radius:3px;background:#fff;font-weight:400}
+#login{max-width:340px;margin:12vh auto;background:#fff;padding:28px;display:grid;gap:14px}
+#login p{margin:0}.error{color:#a11616;font-weight:600}
+header{display:flex;gap:16px;align-items:center;background:#3b2115;color:#fff;padding:12px 16px}
+header strong{margin-right:auto}header a{color:#fff}header button{background:none;color:#fff;border-color:#fff}
+nav{display:flex;flex-wrap:wrap;gap:6px;padding:12px 16px 0;max-width:900px;margin:auto}
+nav button[aria-pressed=true]{background:#000;border-color:#000;color:#fff}
+main{max-width:900px;margin:auto;padding:16px 16px 140px;display:grid;gap:14px}
+.card{background:#fff;padding:16px;display:grid;gap:12px;min-width:0}
+.item{grid-template-columns:110px minmax(0,1fr);align-items:start}
+.thumb{width:110px;aspect-ratio:1;object-fit:cover;background:#e2d9d3;display:block}
+.fields{display:grid;gap:10px;min-width:0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.tools label{display:flex;gap:6px;align-items:center}
+.tools button,.file{font-size:.9rem;padding:6px 10px}
+.file{display:inline-block;border:1px solid #3b2115;border-radius:3px;cursor:pointer;font-weight:400;position:relative;text-align:center;background:#fff}
+.file input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%}
+.file:focus-within{outline:3px solid #a9744c}
+.bar{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid #3b2115;display:flex;gap:10px;align-items:center;justify-content:flex-end;padding:10px 16px}
+.bar p{margin:0 auto 0 0;font-weight:600;font-size:.9rem}
+@media(max-width:560px){.item{grid-template-columns:minmax(0,1fr)}.thumb{width:140px}.two{grid-template-columns:1fr}.bar{flex-wrap:wrap}.bar p{width:100%}}

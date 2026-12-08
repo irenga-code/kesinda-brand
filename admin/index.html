@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Kesinda Brand admin</title>
+<link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body>
+<form id="login" hidden>
+  <h1>Kesinda Brand</h1>
+  <p>Sign in to change your website.</p>
+  <label>Password<input id="pw" type="password" autocomplete="current-password" required></label>
+  <button class="main">Sign in</button>
+  <p class="error" id="loginError" role="alert"></p>
+</form>
+
+<div id="app" hidden>
+  <header>
+    <strong>Kesinda admin</strong>
+    <a href="/" target="_blank">View website</a>
+    <button id="logout">Sign out</button>
+  </header>
+  <nav id="tabs"></nav>
+  <main id="panel"></main>
+  <div class="bar">
+    <p id="status" role="status"></p>
+    <button id="undo">Undo last save</button>
+    <button id="save" class="main">Save changes</button>
+  </div>
+</div>
+<script src="/admin/admin.js"></script>
+</body>
+</html>
